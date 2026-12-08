@@ -1,7 +1,7 @@
 import json
 import os
 from datetime import datetime
-from zipfile import ZipFile
+from zipfile import ZIP_DEFLATED, ZipFile
 
 import requests
 from bs4 import BeautifulSoup
@@ -112,7 +112,8 @@ def write_index():
 
 
 def zip_bible(filename):
-    with ZipFile(os.path.join(os.getcwd(), f'{filename}.zip'), 'w') as zip:
-        for file in os.listdir('data'):
+    path = os.path.join(os.getcwd(), f'{filename}.zip')
+    with ZipFile(path, 'w', ZIP_DEFLATED) as zip:
+        for file in sorted(os.listdir('data')):
             zip.write(os.path.join('data', file))
     print(f'Bible {filename} zipped successfully!')
