@@ -139,4 +139,5 @@ Este é um projeto independente, sem vínculo com a editora. O site oficial da B
 **BV Books**, declara todos os direitos reservados. Antes de publicar ou distribuir o texto, peça
 autorização pela [página de contato](https://bkjfiel.com.br/contato/).
 
-O texto foi extraído de [bkjfiel.com.br](https://bkjfiel.com.br/) em 2024 e recebeu correções pontuais depois.
+O texto foi extraído de [bkjfiel.com.br](https://bkjfiel.com.br/) em 2024 e atualizado com a
+revisão do site consultada em 08/12/2026, com correções pontuais.
