@@ -13,6 +13,8 @@ aplicativos, sites e estudos.
 
 📚 Procurando a outra tradução? Veja a **[Bíblia Almeida Corrigida Fiel (ACF)](https://github.com/WilliamSampaio/pt-BR_ACF)**, no mesmo formato.
 
+🌍 Este repositório faz parte do **[Holy Dataset](https://github.com/WilliamSampaio/holy-dataset/blob/master/README.pt-BR.md)**, que reúne todas as traduções. Contribuições são bem-vindas!
+
 ## 🚀 Comece aqui
 
 1. **[Baixe o arquivo pt-BR_BKJ1611.zip](https://github.com/WilliamSampaio/pt-BR_BKJ1611/raw/master/pt-BR_BKJ1611.zip)**, com a Bíblia inteira.
