@@ -51,6 +51,12 @@ A lista começa em zero, então o versículo 16 é `verses[15]`.
 
 Os títulos dos Salmos, como "Salmo de Davi", não estão incluídos.
 
+> [!NOTE]
+> A BKJ 1611 tem 4 versículos a menos que a [ACF](https://github.com/WilliamSampaio/pt-BR_ACF), mas não é
+> texto faltando: a divisão dos versículos é que muda no fim de Juízes 5, 1 Samuel 20 e 3 João, e em
+> 1 Reis 22. Ao comparar as duas, atenção a 1 Reis 22: do versículo 45 da ACF em diante, o
+> correspondente na BKJ tem um número a menos (o 45 da ACF é o 44 da BKJ).
+
 <details>
 <summary><strong>Ver o número de cada livro</strong></summary>
 
